@@ -1,44 +1,13 @@
-# Hey there, I'm Sayan Bhowal
-<img src="https://github.com/user-attachments/assets/c3e59f45-f4ac-499e-a9c2-9322624c288e" width="100%">
-I am a backend developer. I specialize in Python (FastAPI). I have made various backend projects including LLM APIs integrated microservices (like webpage summarizer and fast asssignment writer), URL shortener, Messaging API, public JSON whiteboard and so on. As a hobby, I like to explore math and physics concepts and i have made small projects like simple linear regression model and a 2D projectile motion simulator with C++. I absolutely love terminals, and I do simple bash scripting as a hobby.
+[Note: Once in a while, I write essays on my github page [synbhwl.github.io](https://synbhwl.github.io)]
 
-## Socials
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayancodes)
-[![discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1381466802189631540)
+1. What you are seeing here, is a compilation of my once obsession. 
 
-## Main stack 
-![python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+2. I think it all started with wanting to have a page of my own, where I could host the essays and poems that I wrote. With a lot of tinkering, I did manage to set up a barely working github page with barely working HTML and CSS holding it all together.
 
-## Other Tech I have used
-I have used a variety of tech and i am still exploring in an attempt to increase my breadth of knowledge. 
-### Other languages I have used
-![cpp](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+3. I dont remember exactly when it was that I decided to learn python but it got me extremely interested in programming. But well, I had barely learned how to write an if statement  when my laptop broke down due to some unrelated reason. The technicians couldn't accurately diagnose the problem and I burned some savings in the process. I decided to move on.
 
-### Other frameworks and libraries I have used
-![nodejs](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![expressjs](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![axios](https://img.shields.io/badge/axios.js-854195?style=for-the-badge&logo=axios&logoColor=5A29E4)
-![jwt](https://img.shields.io/badge/json%20web%20tokens-323330?style=for-the-badge&logo=json-web-tokens&logoColor=pink)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+4. But I didn't stop learning python. I did it on the smartphone. Eventually, I did borrow a hilariously old, but admiringly loyal, laptop (32 bit, with a windows 7), which I was too scared to install Linux in. I did rest of my tinkering there.
 
-### Databses
-![sqlite](https://img.shields.io/badge/Sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![postgres](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+5. I also tried Javascript, C++, Golang, Java too for some time; built little projects with FastAPI, Node and so on. I developed a special love for terminals. I could only use the git bash at the time but that didn't stop me from pretending to be cracked. I learned using vim and other small CLI tools. It really was a good time.
 
-### Deployement
-![railway](https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=white)
-
-### Other tech
-![vim](https://img.shields.io/badge/VIM-%2311AB00.svg?&style=for-the-badge&logo=vim&logoColor=white)
-![md](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-
-## Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=synbhwl&layout=compact)
+6. But I must admit that neither my effort nor my hardware was sufficient to land a serious job in the cutthroat competition of tech. I eventually moved on to other things, and unfortunately, I hardly code anymore. At all. But regardless, all these repos and files and mds will always have be special to me.
